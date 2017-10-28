@@ -1,0 +1,2 @@
+This project is based on https://github.com/seeschweiler/jsissuetracker. A basic pure javascript front end project using local storage to store and display issues.
+Here i am trying to use more advanced tech stack to create a full stack webapp
